@@ -1,0 +1,10 @@
+# Configurações do VS Code
+.vscode/
+
+# Pastas de trabalho
+extras/
+graficos/
+analise/
+
+# Arquivos compactados
+*.zip
