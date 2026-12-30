@@ -57,15 +57,15 @@ The course is about how to organize data in memory so that a program can work wi
 
 Throughout the semester, we covered:
 
-- complexity analysis and asymptotic notation, including recursion and the Master Theorem;
-- sorting algorithms, from the simplest ones (bubble, insertion, selection) to the more efficient ones (merge sort, quicksort, heapsort, radix sort, among others);
-- lists, stacks and queues, implemented with arrays and with pointers;
-- heaps and priority queues;
-- sparse matrices;
-- graphs and trees;
-- disjoint set structures;
-- hash tables;
-- balanced trees (AVL and red-black) and B-trees;
+- complexity analysis and asymptotic notation, including recursion and the Master Theorem.
+- sorting algorithms, from the simplest ones (bubble, insertion, selection) to the more efficient ones (merge sort, quicksort, heapsort, radix sort, among others).
+- lists, stacks and queues, implemented with arrays and with pointers.
+- heaps and priority queues.
+- sparse matrices.
+- graphs and trees.
+- disjoint set structures.
+- hash tables.
+- balanced trees (AVL and red-black) and Binary trees.
 - external memory, external sorting and locality of reference.
 
 All the practical work was done in C++ and, as required by the course, without using ready-made structures from the standard library. In other words, every list, tree or graph used in the assignments was implemented from scratch.
